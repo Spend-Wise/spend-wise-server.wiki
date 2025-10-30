@@ -5,9 +5,7 @@ Your gateway to the smart, seamless, and secure financial experience powering **
 
 ---
 
-## 🧭 Navigation Bar
-
-| 🌍 [Overview](#-project-overview) | ⚙️ [Architecture](#-behind-the-scenes) | 💡 [Features](#-core-features) | 📚 [Docs](#-technical-docs) | ❤️ [Contributors](#-team--contributors) |
+| 🌍 [Home](Home) | ⚙️ [Architecture](#-behind-the-scenes) | 💡 [Features](#-core-features) | 📚 [Docs](#-technical-docs) | ❤️ [Contributors](#-team--contributors) |
 |:---------------------------------:|:-------------------------------------:|:------------------------------:|:----------------------------:|:-------------------------------------:|
 
 ---
