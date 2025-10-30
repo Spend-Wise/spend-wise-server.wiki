@@ -1,14 +1,11 @@
+| 🌍 [Home](Home) | ⚙️ [Architecture](#-behind-the-scenes) | 💡 [Features](#-core-features) | 📚 [Docs](#-technical-docs) | ❤️ [Contributors](#-team--contributors) |
+|:---------------------------------:|:-------------------------------------:|:------------------------------:|:----------------------------:|:-------------------------------------:|
+
 # 🌟 **Spend Wise — Server Portal**
 
 Welcome to the **Spend Wise Server**!  
 Your gateway to the smart, seamless, and secure financial experience powering **Spend Wise** 💰🚀  
 
----
-
-| 🌍 [Home](Home) | ⚙️ [Architecture](#-behind-the-scenes) | 💡 [Features](#-core-features) | 📚 [Docs](#-technical-docs) | ❤️ [Contributors](#-team--contributors) |
-|:---------------------------------:|:-------------------------------------:|:------------------------------:|:----------------------------:|:-------------------------------------:|
-
----
 
 ## 🌈 Project Overview
 
