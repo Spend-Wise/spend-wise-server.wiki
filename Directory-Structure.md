@@ -1,3 +1,4 @@
+```bash
 fastapi_app/
 ├── app/
 │   ├── __init__.py
@@ -33,3 +34,4 @@ fastapi_app/
 ├── requirements.txt          
 ├── README.md
 └── run.sh                     # (optional) startup script
+```
